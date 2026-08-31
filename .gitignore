@@ -11,3 +11,4 @@ venv/
 data/*.csv
 output/*.json
 output/*.jsonl
+.DS_Store
