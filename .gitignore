@@ -1,0 +1,13 @@
+# Environment & Secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Data & Output files (regenerable)
+data/*.csv
+output/*.json
+output/*.jsonl
